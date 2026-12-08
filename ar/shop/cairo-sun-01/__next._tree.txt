@@ -1,8 +1,8 @@
-:HL["/nazra-v3/_next/static/chunks/38-hl21mgkz6f.css","style"]
+:HL["/nazra-v3/_next/static/chunks/3fon8o1vgj0k0.css","style"]
 :HL["/nazra-v3/_next/static/chunks/24x3qhyysah7r.css","style"]
 :HL["/nazra-v3/_next/static/chunks/244xh0jktohky.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"cairo-sun-01","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"shop","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"DV3bnovjfnf3VMNidXzdC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"4WOZGa9ew0tEq02mXyamN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
