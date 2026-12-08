@@ -1,8 +1,8 @@
-:HL["/nazra-v3/_next/static/chunks/1ys7ep6pz553_.css","style"]
+:HL["/nazra-v3/_next/static/chunks/34nzr3eeppa0s.css","style"]
 :HL["/nazra-v3/_next/static/chunks/24x3qhyysah7r.css","style"]
 :HL["/nazra-v3/_next/static/chunks/244xh0jktohky.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"horus-08","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"shop","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"SwEZ9RUX0cWk2wVQJeLXN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ThSVI8fjBReWdTyybvIFV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
