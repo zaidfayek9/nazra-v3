@@ -1,8 +1,8 @@
-:HL["/nazra-v3/_next/static/chunks/34nzr3eeppa0s.css","style"]
+:HL["/nazra-v3/_next/static/chunks/18pht9iwmlc--.css","style"]
 :HL["/nazra-v3/_next/static/chunks/24x3qhyysah7r.css","style"]
 :HL["/nazra-v3/_next/static/chunks/244xh0jktohky.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"noor-07","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"shop","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"dRjTtpg_v-pVB0HDL6pol","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"UZ5a2RrvhL0ybJeNd1Hqj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
