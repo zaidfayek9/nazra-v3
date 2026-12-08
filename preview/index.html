@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>نظرة / NAZRA</title>
+    <meta name="description" content="نظرة، براند نضارات مصري مستقل. NAZRA, an independent Egyptian eyewear label." />
+    <link rel="icon" href="/nazra-v3/preview/favicon.svg" />
+    <link rel="alternate" hreflang="ar" href="ar/" />
+    <link rel="alternate" hreflang="en" href="en/" />
+    <link rel="alternate" hreflang="x-default" href="ar/" />
+    <meta http-equiv="refresh" content="0; url=ar/" />
+    <script>
+      (function () {
+        var saved = null;
+        try { saved = window.localStorage.getItem('nazra-locale'); } catch (e) { saved = null; }
+        var lang = saved;
+        if (lang !== 'ar' && lang !== 'en') {
+          var nav = (navigator.language || 'ar').toLowerCase();
+          lang = nav.indexOf('ar') === 0 ? 'ar' : 'en';
+        }
+        // Relative to wherever this file is served, so the same build works at the
+        // domain root and under a sub-path such as /nazra-demo/.
+        window.location.replace(lang + '/');
+      })();
+    </script>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #F8F6F1; color: #1B1B1B; font-family: system-ui, sans-serif; }
+      a { color: #164E59; font-size: 18px; margin: 0 12px; }
+      p { font-size: 16px; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div>
+      <p>بنجهّز النسخة اللي تناسبك. / Getting the version that suits you.</p>
+      <p><a href="ar/" hreflang="ar" lang="ar">العربية</a> <a href="en/" hreflang="en" lang="en">English</a></p>
+    </div>
+    <noscript>
+      <p><a href="ar/" hreflang="ar" lang="ar">العربية</a> <a href="en/" hreflang="en" lang="en">English</a></p>
+    </noscript>
+  </body>
+</html>

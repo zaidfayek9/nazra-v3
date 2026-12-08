@@ -1,0 +1,1 @@
+.Qh_SSG_page{padding-block:var(--s-6) var(--s-8);gap:var(--s-4);display:grid}.Qh_SSG_cols{gap:var(--s-5);grid-template-columns:1fr;margin-block-start:var(--s-5);display:grid}.Qh_SSG_cols ul{color:var(--ink-soft);gap:8px;padding-inline-start:1.2em;display:grid}@media (min-width:760px){.Qh_SSG_cols{grid-template-columns:1fr 1fr}}
