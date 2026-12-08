@@ -1,8 +1,8 @@
-:HL["/nazra-v3/_next/static/chunks/1d2v_13wh59st.css","style"]
-:HL["/nazra-v3/_next/static/chunks/401g-451amsy2.css","style"]
+:HL["/nazra-v3/_next/static/chunks/34r_ge8b-h9bw.css","style"]
+:HL["/nazra-v3/_next/static/chunks/1j0yfiucz1xy6.css","style"]
 :HL["/nazra-v3/_next/static/chunks/1eqkd3wb2yyb4.css","style"]
 :HL["/nazra-v3/_next/static/chunks/244xh0jktohky.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"shop","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"N7_aUQLVNKAldVkfGXBq1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VTAYdLuAt5ZpI5S3aIJHD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
