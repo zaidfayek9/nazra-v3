@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zaidfayek9.github.io/nazra-demo/sitemap.xml
+Sitemap: https://zaidfayek9.github.io/nazra-v3/sitemap.xml
